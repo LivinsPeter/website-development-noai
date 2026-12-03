@@ -125,6 +125,51 @@ button {
     color: #aaaabd;
 }
 
+/* 1. Align items and create the gap */
+.search-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px; /* Adjust this value to increase or decrease the gap */
+  margin: 20px auto;
+}
+
+/* 2. Style the input field */
+.search-input {
+  padding: 12px 18px;
+  font-size: 16px;
+  border-radius: 12px; /* Curved borders */
+  border: 1px solid #2d2d44;
+  background-color: #161625; /* Blends with your dark background */
+  color: #ffffff;
+  width: 300px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+/* Highlight border when the user clicks inside */
+.search-input:focus {
+  border-color: #8a4fff; 
+}
+
+/* 3. Style the button with the exact same border-radius */
+.search-button {
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 12px; /* Matches the input's border-radius */
+  border: none;
+  background-color: #8a4fff; /* Purple accent to match your first card */
+  color: #ffffff;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.search-button:hover {
+  background-color: #7436eb;
+}
+
+
 .event-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
